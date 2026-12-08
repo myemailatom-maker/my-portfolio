@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Cross-Platform Media & Notes App",
+    "category": "App / Web",
+    "description": "Offline local caching၊ background sync နဲ့ clean mobile/desktop UI ပါဝင်တဲ့ application တစ်ခုဖြစ်ပါတယ်။",
+    "tags": ["Flutter", "SQLite", "REST API"],
+    "demoUrl": "https://example.com/demo-1",
+    "repoUrl": "https://github.com/yourusername/project-1"
+  },
+  {
+    "title": "Automation & Webhook Service",
+    "category": "Backend / Bot",
+    "description": "Scheduled task reminders၊ database persistence နဲ့ external service integration တွေကို ချိတ်ဆက်ပေးတဲ့ backend service ဖြစ်ပါတယ်။",
+    "tags": ["Python", "FastAPI", "PostgreSQL", "Docker"],
+    "demoUrl": "https://example.com/demo-2",
+    "repoUrl": "https://github.com/yourusername/project-2"
+  },
+  {
+    "title": "Self-Hosted Stack & Monitoring",
+    "category": "DevOps",
+    "description": "Containerized services၊ reverse proxy နဲ့ automated backup workflow တွေကို Linux environment ပေါ်မှာ စီမံထားတဲ့ setup ဖြစ်ပါတယ်။",
+    "tags": ["Docker Compose", "Linux", "Backup"],
+    "demoUrl": "",
+    "repoUrl": "https://github.com/yourusername/project-3"
+  }
+]
